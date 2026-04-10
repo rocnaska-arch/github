@@ -95,6 +95,19 @@ fork then clone(git clone <url>)
 
 contribute -> pull request
 
+**Generating SSH keys**
+
+ssh-keygen -b 4096 -t rsa (generating ssh keys inside .ssh folder)
+then go for the .pub key copy and paste in github
+
+ssh-keyscan github.com >> ~/.ssh/known_hosts (
+  this add GitHub’s SSH host key to your system’s trusted list so your machine recognizes GitHub as a safe server)
+
+then u can push code
+
+
+
+
 
 
 
